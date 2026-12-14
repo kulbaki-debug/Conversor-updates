@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.4.1",
-  "apkUrl": "https://github.com/kulbaki-debug/Conversor-updates/releases",
-  "notas": "Versión actual. Aquí se publicarán las próximas actualizaciones de la app."
+  "versionCode": 7,
+  "versionName": "0.4.2",
+  "apkUrl": "https://github.com/kulbaki-debug/Conversor-updates/releases/download/v0.4.2/Convierto-a-PDF.apk",
+  "notas": "Arreglos y mejoras internas: la app verifica cada actualización antes de instalarla y busca novedades una vez al día."
 }
