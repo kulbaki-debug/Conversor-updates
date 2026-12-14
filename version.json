@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.4.2",
-  "apkUrl": "https://github.com/kulbaki-debug/Conversor-updates/releases/download/v0.4.2/Convierto-a-PDF.apk",
-  "notas": "Arreglos y mejoras internas: la app verifica cada actualización antes de instalarla y busca novedades una vez al día."
+  "versionCode": 10,
+  "versionName": "0.5.1",
+  "apkUrl": "https://github.com/kulbaki-debug/Conversor-updates/releases/download/v0.5.1/Convierto-a-PDF.apk",
+  "notas": "Ahora abre y lee directo PDF, Word, Excel y PowerPoint. Nueva pantalla de Ayuda con Reportar un problema, sección Acerca de, botón para cerrar el lector y confirmación antes de borrar del historial."
 }
